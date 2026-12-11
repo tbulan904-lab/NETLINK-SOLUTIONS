@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 88" role="img" aria-label="ICONNET">
+  <title>ICONNET</title>
+  <!-- Official ICONNET Colors: Cyan #0093AE & Deep Navy #172858 -->
+  <g transform="translate(14, 15)">
+    <!-- Fiber Pulse Symbol -->
+    <rect x="0" y="8" width="38" height="38" rx="9" fill="#172858"/>
+    <path d="M10 34L19 17L28 34" fill="none" stroke="#0093AE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="19" cy="17" r="3.5" fill="#00D4FF"/>
+    <!-- Wordmark -->
+    <text x="50" y="36" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#172858">ICON<tspan fill="#0093AE">NET</tspan></text>
+    <text x="52" y="53" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8" fill="#0093AE">by PLN Icon Plus</text>
+  </g>
+</svg>

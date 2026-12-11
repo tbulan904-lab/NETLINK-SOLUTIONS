@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 88" role="img" aria-label="Biznet">
+  <title>Biznet</title>
+  <!-- Official Biznet Colors: Dark Blue #291F6C and Light Blue #00A9E8 -->
+  <g transform="translate(16, 16)">
+    <!-- Geometric Connectivity Arc / Emblem -->
+    <circle cx="24" cy="28" r="21" fill="#291F6C"/>
+    <path d="M14 28C14 21 20 15 28 15C33 15 37 17.5 39 21" fill="none" stroke="#00A9E8" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M18 33C20.5 37 25 39 30 38.5C34.5 38 38 35.5 40 32" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="26" cy="27" r="4" fill="#00A9E8"/>
+    <!-- Wordmark -->
+    <text x="58" y="38" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#291F6C">Biz<tspan fill="#00A9E8">net</tspan></text>
+    <text x="60" y="54" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4" fill="#64748B">NETWORKS</text>
+  </g>
+</svg>

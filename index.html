@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NETLINK SOLUTIONS | Infrastruktur Jaringan &amp; Solusi Internet</title>
+  <meta name="description"
+    content="NETLINK SOLUTIONS menyediakan layanan instalasi fiber optic, dukungan pemasangan internet provider (IndiHome, Biznet, Iconnet), konfigurasi jaringan MikroTik, serta maintenance infrastruktur jaringan untuk rumah dan bisnis di Surakarta dan sekitarnya.">
+  <meta name="theme-color" content="#F3F0E8">
+  <!-- Pre-paint Theme & Language Initialization (prevents FOUC) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("netlink_theme") || "system";
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var resolvedTheme = savedTheme === "system" ? (prefersDark ? "dark" : "light") : savedTheme;
+        if (resolvedTheme !== "dark" && resolvedTheme !== "light") resolvedTheme = "light";
+        document.documentElement.setAttribute("data-theme", resolvedTheme);
+        document.documentElement.setAttribute("data-theme-mode", savedTheme);
+
+        var savedLang = localStorage.getItem("netlink_lang");
+        if (savedLang === "en" || savedLang === "id") {
+          document.documentElement.setAttribute("lang", savedLang);
+        }
+      } catch (e) { }
+    })();
+  </script>
+
+  <!-- Google Fonts: Manrope, Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="brand-logo" aria-label="NETLINK SOLUTIONS">
+        <span class="brand-logo__icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="8" fill="#242522" />
+            <path d="M10 24L18 11L26 24" stroke="#777B5B" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M10 24H26" stroke="#B76E4D" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="18" cy="11" r="2.75" fill="#B76E4D" />
+            <circle cx="10" cy="24" r="2.4" fill="#F3F0E8" />
+            <circle cx="26" cy="24" r="2.4" fill="#F3F0E8" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">NETLINK</span>
+          <span class="brand-logo__sub">SOLUTIONS</span>
+        </span>
+      </a>
+
+      <nav class="navbar__nav" id="nav-menu" aria-label="Main Navigation">
+        <ul class="navbar__list" id="nav-list">
+          <li style="--nav-i: 0;"><a href="#home" class="navbar__link active" data-i18n="nav.home">Beranda</a></li>
+          <li style="--nav-i: 1;"><a href="#about" class="navbar__link" data-i18n="nav.about">Tentang Kami</a></li>
+          <li style="--nav-i: 2;"><a href="#services" class="navbar__link" data-i18n="nav.services">Layanan</a></li>
+          <li style="--nav-i: 3;"><a href="#projects" class="navbar__link" data-i18n="nav.projects">Proyek</a></li>
+          <li style="--nav-i: 4;"><a href="#pricing" class="navbar__link" data-i18n="nav.pricing">Harga</a></li>
+          <li style="--nav-i: 5;"><a href="#contact" class="navbar__link" data-i18n="nav.contact">Kontak</a></li>
+          <span class="navbar__indicator" id="nav-indicator" aria-hidden="true"></span>
+        </ul>
+
+        <div class="navbar__mobile-cta">
+          <button type="button" class="btn btn--primary btn--full js-whatsapp-btn" data-wa-key="hero">
+            <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+            </svg>
+            <span data-i18n="nav.cta">Konsultasi</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Right Actions: CTA, Three-Dots Settings Menu (⋮), Hamburger -->
+      <div class="navbar__actions">
+        <button type="button" class="btn btn--primary btn--sm navbar__cta js-whatsapp-btn" data-wa-key="hero">
+          <span data-i18n="nav.cta">Konsultasi</span>
+        </button>
+
+        <div class="settings-menu" id="settings-menu">
+          <button type="button" class="settings-trigger" id="settings-menu-btn"
+            aria-label="Pengaturan tampilan dan bahasa" aria-haspopup="true" aria-expanded="false"
+            aria-controls="settings-popover">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="5.5" r="1.8" />
+              <circle cx="12" cy="12" r="1.8" />
+              <circle cx="12" cy="18.5" r="1.8" />
+            </svg>
+          </button>
+
+          <div class="settings-popover" id="settings-popover" role="dialog" aria-label="Settings" hidden>
+            <div class="settings-popover__header">
+              <span class="settings-popover__title" data-i18n="nav.settingsTitle">PENGATURAN</span>
+            </div>
+
+            <div class="settings-popover__group">
+              <p class="settings-popover__group-label" data-i18n="nav.themeLabel">Tampilan</p>
+              <div class="settings-popover__options" role="group" aria-label="Appearance options">
+                <button type="button" class="settings-option" data-theme-option="light" aria-pressed="false">
+                  <span class="settings-option__left">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="4" />
+                      <path
+                        d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                    <span data-i18n="nav.themeLight">Mode Terang</span>
+                  </span>
+                  <svg class="settings-option__check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </button>
+
+                <button type="button" class="settings-option" data-theme-option="dark" aria-pressed="false">
+                  <span class="settings-option__left">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <span data-i18n="nav.themeDark">Mode Gelap</span>
+                  </span>
+                  <svg class="settings-option__check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </button>
+
+                <button type="button" class="settings-option" data-theme-option="system" aria-pressed="false">
+                  <span class="settings-option__left">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="3" width="20" height="14" rx="2" />
+                      <line x1="8" y1="21" x2="16" y2="21" />
+                      <line x1="12" y1="17" x2="12" y2="21" />
+                    </svg>
+                    <span data-i18n="nav.themeSystem">Ikuti Sistem</span>
+                  </span>
+                  <svg class="settings-option__check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="settings-popover__divider" aria-hidden="true"></div>
+
+            <div class="settings-popover__group">
+              <p class="settings-popover__group-label" data-i18n="nav.langLabel">Bahasa</p>
+              <div class="settings-popover__options" role="group" aria-label="Language options">
+                <button type="button" class="settings-option" data-lang-option="id" aria-pressed="true">
+                  <span class="settings-option__left">
+                    <span class="settings-lang-code" aria-hidden="true">ID</span>
+                    <span data-i18n="nav.langId">Bahasa Indonesia</span>
+                  </span>
+                  <svg class="settings-option__check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </button>
+
+                <button type="button" class="settings-option" data-lang-option="en" aria-pressed="false">
+                  <span class="settings-option__left">
+                    <span class="settings-lang-code" aria-hidden="true">EN</span>
+                    <span data-i18n="nav.langEn">English</span>
+                  </span>
+                  <svg class="settings-option__check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Buka menu navigasi" aria-expanded="false"
+          aria-controls="nav-menu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="nav-backdrop" hidden aria-hidden="true"></div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__grid-bg" id="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__eyebrow hero-stagger" style="--hero-order: 0;">
+            <span class="hero__eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">SOLUSI INFRASTRUKTUR JARINGAN &amp; INTERNET</span>
+          </div>
+
+          <h1 class="hero__title hero-stagger" style="--hero-order: 1;" data-i18n="hero.title">
+            Menghubungkan Dunia Anda Melalui Solusi Jaringan yang Lebih Cerdas.
+          </h1>
+
+          <p class="hero__subtitle hero-stagger" style="--hero-order: 2;" data-i18n="hero.subtitle">
+            Konektivitas internet yang andal dan solusi infrastruktur jaringan profesional untuk rumah maupun bisnis.
+          </p>
+
+          <div class="hero__cta-group hero-stagger" style="--hero-order: 3;">
+            <button type="button" class="btn btn--primary btn--lg js-whatsapp-btn" data-wa-key="hero">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+              </svg>
+              <span data-i18n="hero.ctaPrimary">Konsultasi</span>
+            </button>
+            <a href="#services" class="btn btn--outline-hero btn--lg">
+              <span data-i18n="hero.ctaSecondary">Jelajahi Layanan</span>
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+
+          <ul class="hero__trust-list hero-stagger" style="--hero-order: 4;">
+            <li class="hero__trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span data-i18n="hero.trust1">Instalasi Profesional</span>
+            </li>
+            <li class="hero__trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="8" rx="2" />
+                <rect x="2" y="14" width="20" height="8" rx="2" />
+                <line x1="6" y1="6" x2="6.01" y2="6" />
+                <line x1="6" y1="18" x2="6.01" y2="18" />
+              </svg>
+              <span data-i18n="hero.trust2">Konektivitas Andal</span>
+            </li>
+            <li class="hero__trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+              <span data-i18n="hero.trust3">Dukungan Teknis</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" id="hero-visual">
+          <svg class="hero__topology-accent" viewBox="0 0 220 140" fill="none" aria-hidden="true">
+            <path d="M18 112 L78 52 L144 74 L202 22" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4" />
+            <path d="M78 52 L116 18 L202 22" stroke="currentColor" stroke-width="1.2" opacity="0.55" />
+            <circle cx="18" cy="112" r="4" fill="currentColor" />
+            <circle cx="78" cy="52" r="4.5" fill="var(--accent-primary)" />
+            <circle cx="144" cy="74" r="4" fill="currentColor" />
+            <circle cx="116" cy="18" r="3.5" fill="currentColor" opacity="0.65" />
+            <circle cx="202" cy="22" r="5" fill="var(--accent-primary)" />
+          </svg>
+          <div class="hero__media-shell">
+            <div class="hero__image-frame hero-image-reveal">
+              <img src="assets/images/hero-network.jpg"
+                alt="Rack server dan infrastruktur jaringan fiber optic NETLINK SOLUTIONS" width="800" height="520">
+            </div>
+            <div class="hero__caption-bar">
+              <div class="hero__caption-meta">
+                <span class="hero__signal-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="hero__caption-label" data-i18n="hero.badgeLabel">Area Layanan</span>
+                  <strong class="hero__caption-value" data-i18n="hero.badgeValue">Surakarta &amp; Sekitarnya</strong>
+                </div>
+              </div>
+              <p class="hero__caption-note" data-i18n="hero.imageCaption">
+                Infrastruktur rack server &amp; terminasi jaringan terstruktur — NETLINK SOLUTIONS.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars Strip -->
+    <section class="pillars-strip" aria-label="Core Capabilities">
+      <div class="container">
+        <div class="pillars-strip__grid">
+          <a href="#services" class="pillar-item reveal reveal--up" style="--stagger: 0;">
+            <span class="pillar-item__num">01</span>
+            <div>
+              <h2 class="pillar-item__title" data-i18n="pillars.s1Title">Instalasi Fiber Optic</h2>
+              <p class="pillar-item__desc" data-i18n="pillars.s1Desc">Instalasi jaringan fiber optic.</p>
+            </div>
+          </a>
+          <a href="#services" class="pillar-item reveal reveal--up" style="--stagger: 1;">
+            <span class="pillar-item__num">02</span>
+            <div>
+              <h2 class="pillar-item__title" data-i18n="pillars.s2Title">Konfigurasi Jaringan</h2>
+              <p class="pillar-item__desc" data-i18n="pillars.s2Desc">Konfigurasi perangkat jaringan.</p>
+            </div>
+          </a>
+          <a href="#services" class="pillar-item reveal reveal--up" style="--stagger: 2;">
+            <span class="pillar-item__num">03</span>
+            <div>
+              <h2 class="pillar-item__title" data-i18n="pillars.s3Title">Dukungan Provider Internet</h2>
+              <p class="pillar-item__desc" data-i18n="pillars.s3Desc">Dukungan pemasangan provider.</p>
+            </div>
+          </a>
+          <a href="#services" class="pillar-item reveal reveal--up" style="--stagger: 3;">
+            <span class="pillar-item__num">04</span>
+            <div>
+              <h2 class="pillar-item__title" data-i18n="pillars.s4Title">Pemeliharaan Teknis</h2>
+              <p class="pillar-item__desc" data-i18n="pillars.s4Desc">Pemeliharaan infrastruktur.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section--surface" id="services">
+      <div class="container">
+        <div class="section-header section-header--split reveal reveal--up">
+          <div>
+            <span class="section-label" data-i18n="services.label">LAYANAN KAMI</span>
+            <h2 class="section-title" data-i18n="services.title">Solusi Jaringan Terstruktur untuk Setiap Skala
+              Kebutuhan.</h2>
+          </div>
+          <p class="section-desc" data-i18n="services.desc">
+            Kami menghadirkan empat layanan inti dalam instalasi, konfigurasi, dukungan provider, dan pemeliharaan
+            infrastruktur jaringan internet.
+          </p>
+        </div>
+
+        <div class="services__editorial-grid">
+          <article class="service-row reveal reveal--left" style="--stagger: 0;">
+            <div class="service-row__media">
+              <img src="assets/images/fiber-optic.jpg" alt="Instalasi kabel dan perangkat jaringan fiber optic"
+                width="480" height="320" loading="lazy">
+              <span class="service-row__index">01</span>
+            </div>
+            <div class="service-row__body">
+              <div class="service-row__head">
+                <span class="service-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 17l6-6-6-6" />
+                    <path d="M12 19h8" />
+                    <circle cx="18" cy="7" r="2.5" />
+                    <path d="M13 11l3.5-2.5" />
+                  </svg>
+                </span>
+                <h3 class="service-row__title" data-i18n="services.s1Title">Instalasi Fiber Optic</h3>
+              </div>
+              <p class="service-row__desc" data-i18n="services.s1Desc">
+                Layanan pemasangan infrastruktur jaringan fiber optic yang rapi dan teruji untuk rumah, perkantoran, dan
+                bangunan komersial.
+              </p>
+              <ul class="service-row__scope" data-i18n-list="services.s1Scope">
+                <li>Instalasi jaringan fiber optic</li>
+                <li>Penataan &amp; perapian jalur kabel</li>
+                <li>Pemasangan perangkat pendukung</li>
+                <li>Pengujian kualitas &amp; redaman koneksi</li>
+              </ul>
+              <button type="button" class="service-row__btn js-whatsapp-btn" data-wa-key="fiber">
+                <span data-i18n="services.consultBtn">Konsultasikan Layanan</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-row reveal reveal--right" style="--stagger: 1;">
+            <div class="service-row__media">
+              <img src="assets/images/mikrotik-router.jpg" alt="Konfigurasi router MikroTik, switch, dan jaringan lokal"
+                width="480" height="320" loading="lazy">
+              <span class="service-row__index">02</span>
+            </div>
+            <div class="service-row__body">
+              <div class="service-row__head">
+                <span class="service-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="2" y="13" width="20" height="7" rx="2" />
+                    <path d="M6 13V7" />
+                    <path d="M18 13V5" />
+                    <circle cx="6" cy="5" r="1.5" />
+                    <circle cx="18" cy="3.5" r="1.5" />
+                    <path d="M6 16.5h.01M10 16.5h.01M14 16.5h4" />
+                  </svg>
+                </span>
+                <h3 class="service-row__title" data-i18n="services.s2Title">Konfigurasi Jaringan</h3>
+              </div>
+              <p class="service-row__desc" data-i18n="services.s2Desc">
+                Pengaturan router (termasuk MikroTik), switch, serta optimalisasi arsitektur jaringan lokal dan internet
+                agar berjalan stabil.
+              </p>
+              <ul class="service-row__scope" data-i18n-list="services.s2Scope">
+                <li>Konfigurasi router &amp; MikroTik</li>
+                <li>Konfigurasi switch jaringan</li>
+                <li>Pengaturan segmen LAN dan WAN</li>
+                <li>Optimalisasi &amp; manajemen bandwidth</li>
+              </ul>
+              <button type="button" class="service-row__btn js-whatsapp-btn" data-wa-key="mikrotik">
+                <span data-i18n="services.consultBtn">Konsultasikan Layanan</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-row reveal reveal--left" style="--stagger: 2;">
+            <div class="service-row__media">
+              <img src="assets/images/internet-installation.jpg"
+                alt="Pemasangan perangkat internet provider untuk rumah dan kantor" width="480" height="320"
+                loading="lazy">
+              <span class="service-row__index">03</span>
+            </div>
+            <div class="service-row__body">
+              <div class="service-row__head">
+                <span class="service-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                    <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                    <circle cx="12" cy="20" r="1" />
+                  </svg>
+                </span>
+                <h3 class="service-row__title" data-i18n="services.s3Title">Dukungan Provider Internet</h3>
+              </div>
+              <p class="service-row__desc" data-i18n="services.s3Desc">
+                Dukungan konsultasi, pengecekan cakupan jaringan, dan bantuan pemasangan layanan internet provider
+                sesuai area yang tersedia.
+              </p>
+              <ul class="service-row__scope" data-i18n-list="services.s3Scope">
+                <li>Instalasi koneksi internet provider</li>
+                <li>Pengaturan perangkat pelanggan sesuai kewenangan</li>
+                <li>Pemeriksaan ketersediaan jaringan</li>
+                <li>Dukungan konektivitas awal</li>
+              </ul>
+              <button type="button" class="service-row__btn js-whatsapp-btn" data-wa-key="provider">
+                <span data-i18n="services.consultBtn">Konsultasikan Layanan</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-row reveal reveal--right" style="--stagger: 3;">
+            <div class="service-row__media">
+              <img src="assets/images/maintenance.jpg"
+                alt="Pemeriksaan perangkat dan pemeliharaan infrastruktur jaringan" width="480" height="320"
+                loading="lazy">
+              <span class="service-row__index">04</span>
+            </div>
+            <div class="service-row__body">
+              <div class="service-row__head">
+                <span class="service-row__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                  </svg>
+                </span>
+                <h3 class="service-row__title" data-i18n="services.s4Title">Pemeliharaan Teknis</h3>
+              </div>
+              <p class="service-row__desc" data-i18n="services.s4Desc">
+                Layanan pemeriksaan berkala, identifikasi gangguan, dan pemeliharaan perangkat untuk menjaga keandalan
+                infrastruktur jaringan.
+              </p>
+              <ul class="service-row__scope" data-i18n-list="services.s4Scope">
+                <li>Pemeriksaan perangkat &amp; jalur jaringan</li>
+                <li>Troubleshooting gangguan koneksi</li>
+                <li>Pemeliharaan infrastruktur &amp; kabel</li>
+                <li>Evaluasi konfigurasi jaringan</li>
+              </ul>
+              <button type="button" class="service-row__btn js-whatsapp-btn" data-wa-key="maintenance">
+                <span data-i18n="services.consultBtn">Konsultasikan Layanan</span>
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Integrated Provider Partners Block -->
+        <div class="providers-panel reveal reveal--scale" id="providers">
+          <div class="providers-panel__head">
+            <div>
+              <span class="section-label" data-i18n="providers.label">PROVIDER INTERNET</span>
+              <h3 class="providers-panel__title" data-i18n="providers.title">Dukungan Pemasangan Provider Internet.</h3>
+              <p class="providers-panel__desc" data-i18n="providers.desc">
+                Kami membantu pelanggan mengenal dan mengakses layanan pemasangan internet dari berbagai provider dengan
+                mempertimbangkan ketersediaan jaringan di lokasi.
+              </p>
+            </div>
+            <button type="button" class="btn btn--olive js-whatsapp-btn" data-wa-key="provider">
+              <span data-i18n="providers.cta">Cek Ketersediaan Jaringan</span>
+            </button>
+          </div>
+
+          <div class="providers__grid">
+            <div class="provider-card reveal reveal--scale" style="--stagger: 0;">
+              <div class="provider-card__logo-wrap">
+                <img src="assets/images/provider-indihome.svg" alt="IndiHome" width="200" height="64" loading="lazy">
+              </div>
+              <span class="provider-card__tag" data-i18n="providers.tag">Layanan Jaringan Provider</span>
+              <p class="provider-card__note" data-i18n="providers.p1Note">
+                Dukungan konsultasi dan bantuan proses pemasangan untuk kebutuhan rumah dan usaha.
+              </p>
+            </div>
+
+            <div class="provider-card reveal reveal--scale" style="--stagger: 1;">
+              <div class="provider-card__logo-wrap">
+                <img src="assets/images/provider-biznet.svg" alt="Biznet" width="200" height="64" loading="lazy">
+              </div>
+              <span class="provider-card__tag" data-i18n="providers.tag">Layanan Jaringan Provider</span>
+              <p class="provider-card__note" data-i18n="providers.p2Note">
+                Pengecekan cakupan area dan dukungan instalasi jaringan internet fiber untuk residensial maupun bisnis.
+              </p>
+            </div>
+
+            <div class="provider-card reveal reveal--scale" style="--stagger: 2;">
+              <div class="provider-card__logo-wrap">
+                <img src="assets/images/provider-iconnet.svg" alt="Iconnet" width="200" height="64" loading="lazy">
+              </div>
+              <span class="provider-card__tag" data-i18n="providers.tag">Layanan Jaringan Provider</span>
+              <p class="provider-card__note" data-i18n="providers.p3Note">
+                Bantuan informasi layanan dan pengajuan pemasangan sesuai cakupan jaringan yang tersedia.
+              </p>
+            </div>
+          </div>
+
+          <p class="providers__disclaimer" data-i18n="providers.disclaimer">
+            Ketersediaan layanan, pilihan paket, dan proses pemasangan mengikuti cakupan jaringan serta ketentuan
+            masing-masing provider.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section section--canvas" id="about">
+      <div class="container about__grid">
+        <div class="about__media">
+          <div class="about__image-wrap reveal reveal--mask">
+            <img src="assets/images/about-technician.jpg"
+              alt="Teknisi jaringan NETLINK SOLUTIONS melakukan penataan kabel fiber optic pada rack server" width="640"
+              height="480" loading="lazy">
+          </div>
+          <div class="about__brand-plate reveal reveal--up" style="--stagger: 2;">
+            <div class="about__brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <div>
+              <p class="about__brand-title" data-i18n="about.badgeTitle">NETLINK SOLUTIONS</p>
+              <p class="about__brand-desc" data-i18n="about.badgeDesc">Connecting Your World, Without Limits.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__content reveal reveal--right">
+          <span class="section-label" data-i18n="about.label">TENTANG NETLINK SOLUTIONS</span>
+          <h2 class="section-title" data-i18n="about.title">Teknologi yang Menghubungkan. Infrastruktur yang Bertahan.
+          </h2>
+          <p class="about__subtitle" data-i18n="about.subtitle">Partner Solusi Jaringan &amp; Infrastruktur Internet
+            Anda.</p>
+
+          <p class="about__paragraph" data-i18n="about.p1">
+            NETLINK SOLUTIONS hadir untuk membantu masyarakat dan pelaku bisnis mendapatkan solusi konektivitas yang
+            sesuai dengan kebutuhan. Kami berfokus pada layanan instalasi fiber optic, dukungan pemasangan internet
+            provider, konfigurasi jaringan, serta pemeliharaan infrastruktur IT.
+          </p>
+          <p class="about__paragraph" data-i18n="about.p2">
+            Melalui pendekatan teknis yang rapi, komunikasi yang jelas, dan dukungan yang tepat sasaran, kami
+            berkomitmen menghadirkan pengalaman layanan jaringan yang praktis dan dapat diandalkan.
+          </p>
+
+          <div class="about__pillars">
+            <div class="about__pillar-box reveal reveal--up" style="--stagger: 0;">
+              <span class="about__pillar-index" aria-hidden="true">01</span>
+              <h3 data-i18n="about.visionTitle">Visi Kami</h3>
+              <p data-i18n="about.visionText">
+                Menjadi mitra solusi konektivitas dan infrastruktur jaringan yang dipercaya berkat instalasi yang rapi,
+                terstruktur, dan berkelanjutan.
+              </p>
+            </div>
+            <div class="about__pillar-box reveal reveal--up" style="--stagger: 1;">
+              <span class="about__pillar-index" aria-hidden="true">02</span>
+              <h3 data-i18n="about.missionTitle">Misi Kami</h3>
+              <p data-i18n="about.missionText">
+                Menyediakan layanan instalasi fiber optic, konfigurasi perangkat jaringan, serta dukungan teknis yang
+                tepat guna bagi rumah dan bisnis.
+              </p>
+            </div>
+            <div class="about__pillar-box reveal reveal--up" style="--stagger: 2;">
+              <span class="about__pillar-index" aria-hidden="true">03</span>
+              <h3 data-i18n="about.commitmentTitle">Komitmen Kualitas</h3>
+              <p data-i18n="about.commitmentText">
+                Mengutamakan ketelitian pengerjaan, pengujian koneksi menyeluruh, serta respons layanan yang jelas di
+                setiap tahap.
+              </p>
+            </div>
+          </div>
+
+          <div class="about__actions">
+            <a href="#contact" class="btn btn--primary">
+              <span data-i18n="about.cta">Diskusikan Kebutuhan Anda</span>
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section--surface" id="advantages">
+      <div class="container editorial-split">
+        <div class="editorial-split__aside reveal reveal--left">
+          <span class="section-label" data-i18n="advantages.label">KEUNGGULAN KAMI</span>
+          <h2 class="section-title" data-i18n="advantages.title">Mengapa Memilih NETLINK SOLUTIONS?</h2>
+          <p class="section-desc" data-i18n="advantages.desc">
+            Kami memahami bahwa konektivitas adalah fondasi aktivitas harian dan operasional bisnis. Setiap pengerjaan
+            kami fokuskan pada kerapian, kejelasan, dan ketepatan solusi.
+          </p>
+
+          <dl class="factual-ledger">
+            <div class="factual-ledger__row">
+              <dt data-i18n="advantages.fact1Label">Area Layanan</dt>
+              <dd data-i18n="advantages.fact1Value">Surakarta &amp; Sekitarnya</dd>
+            </div>
+            <div class="factual-ledger__row">
+              <dt data-i18n="advantages.fact2Label">Fokus Utama</dt>
+              <dd data-i18n="advantages.fact2Value">Fiber Optic, Router &amp; Maintenance</dd>
+            </div>
+            <div class="factual-ledger__row">
+              <dt data-i18n="advantages.fact3Label">Konsultasi Awal</dt>
+              <dd data-i18n="advantages.fact3Value">Gratis via WhatsApp</dd>
+            </div>
+          </dl>
+        </div>
+
+        <ol class="advantages-list">
+          <li class="advantage-row reveal reveal--up" style="--stagger: 0;">
+            <span class="advantage-row__num">01</span>
+            <div class="advantage-row__body">
+              <h3 class="advantage-row__title" data-i18n="advantages.items.0.title">Instalasi Profesional</h3>
+              <p class="advantage-row__desc" data-i18n="advantages.items.0.desc">
+                Instalasi kabel, perangkat terminal, dan tata letak jaringan dikerjakan secara rapi dengan memperhatikan
+                ketahanan jangka panjang.
+              </p>
+            </div>
+          </li>
+          <li class="advantage-row reveal reveal--up" style="--stagger: 1;">
+            <span class="advantage-row__num">02</span>
+            <div class="advantage-row__body">
+              <h3 class="advantage-row__title" data-i18n="advantages.items.1.title">Konektivitas Andal</h3>
+              <p class="advantage-row__desc" data-i18n="advantages.items.1.desc">
+                Setiap jalur dan perangkat dikonfigurasi serta diuji konektivitasnya untuk mendukung kestabilan jaringan
+                harian Anda.
+              </p>
+            </div>
+          </li>
+          <li class="advantage-row reveal reveal--up" style="--stagger: 2;">
+            <span class="advantage-row__num">03</span>
+            <div class="advantage-row__body">
+              <h3 class="advantage-row__title" data-i18n="advantages.items.2.title">Dukungan Teknis Berpengalaman</h3>
+              <p class="advantage-row__desc" data-i18n="advantages.items.2.desc">
+                Didukung pemahaman teknis dalam bidang instalasi fiber optic, konfigurasi router MikroTik, switch, dan
+                penanganan gangguan.
+              </p>
+            </div>
+          </li>
+          <li class="advantage-row reveal reveal--up" style="--stagger: 3;">
+            <span class="advantage-row__num">04</span>
+            <div class="advantage-row__body">
+              <h3 class="advantage-row__title" data-i18n="advantages.items.3.title">Solusi Jaringan Efisien</h3>
+              <p class="advantage-row__desc" data-i18n="advantages.items.3.desc">
+                Perencanaan topologi dan konfigurasi disesuaikan dengan skala penggunaan sehingga lebih efektif dan
+                mudah dikelola.
+              </p>
+            </div>
+          </li>
+          <li class="advantage-row reveal reveal--up" style="--stagger: 4;">
+            <span class="advantage-row__num">05</span>
+            <div class="advantage-row__body">
+              <h3 class="advantage-row__title" data-i18n="advantages.items.4.title">Pelayanan Berorientasi Pelanggan
+              </h3>
+              <p class="advantage-row__desc" data-i18n="advantages.items.4.desc">
+                Komunikasi yang responsif dari tahap konsultasi hingga dukungan purna instalasi demi solusi yang
+                benar-benar sesuai kebutuhan.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects / Our Work Section -->
+    <section class="section section--canvas" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal reveal--up">
+          <div>
+            <span class="section-label" data-i18n="projects.label">PROYEK &amp; DOKUMENTASI</span>
+            <h2 class="section-title" data-i18n="projects.title">Dokumentasi Instalasi &amp; Infrastruktur Jaringan.
+            </h2>
+          </div>
+          <div>
+            <p class="section-desc" data-i18n="projects.desc">
+              Gambaran ruang lingkup pengerjaan kami dalam instalasi fiber optic, penataan infrastruktur jaringan, setup
+              ruang server, dan jaringan nirkabel.
+            </p>
+            <p class="projects__note" data-i18n="projects.note">
+              *Visual di bawah ini merupakan dokumentasi ilustratif lingkup aktivitas pekerjaan instalasi dan
+              infrastruktur jaringan.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects__filters reveal reveal--fade" role="tablist" aria-label="Project categories">
+          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true"
+            data-i18n="projects.filters.all">Semua Kategori</button>
+          <button type="button" class="filter-tab" data-filter="fiber" role="tab" aria-selected="false"
+            data-i18n="projects.filters.fiber">Instalasi Fiber Optic</button>
+          <button type="button" class="filter-tab" data-filter="infra" role="tab" aria-selected="false"
+            data-i18n="projects.filters.infra">Infrastruktur Jaringan</button>
+          <button type="button" class="filter-tab" data-filter="server" role="tab" aria-selected="false"
+            data-i18n="projects.filters.server">Setup Ruang Server</button>
+          <button type="button" class="filter-tab" data-filter="wireless" role="tab" aria-selected="false"
+            data-i18n="projects.filters.wireless">Jaringan Nirkabel</button>
+        </div>
+
+        <div class="projects__grid" id="projects-grid">
+          <article class="project-card reveal reveal--scale" style="--stagger: 0;" data-category="fiber">
+            <div class="project-card__media">
+              <img src="assets/images/portfolio-1.jpg"
+                alt="Teknisi melakukan penyambungan kabel fiber optic dengan fusion splicer" width="600" height="450"
+                loading="lazy">
+              <button type="button" class="project-card__zoom js-lightbox-trigger" aria-label="Perbesar gambar proyek">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </button>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat" data-i18n="projects.items.0.categoryLabel">Instalasi Fiber Optic</span>
+              <h3 class="project-card__title" data-i18n="projects.items.0.title">Terminasi &amp; Fusion Splicing Fiber
+              </h3>
+              <p class="project-card__desc" data-i18n="projects.items.0.desc">Penyambungan dan terminasi kabel fiber
+                optic presisi untuk jalur distribusi internet.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--scale" style="--stagger: 1;" data-category="infra">
+            <div class="project-card__media">
+              <img src="assets/images/portfolio-2.jpg"
+                alt="Penataan kabel jaringan LAN dan fiber patch panel pada rak server" width="600" height="450"
+                loading="lazy">
+              <button type="button" class="project-card__zoom js-lightbox-trigger" aria-label="Perbesar gambar proyek">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </button>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat" data-i18n="projects.items.1.categoryLabel">Infrastruktur Jaringan</span>
+              <h3 class="project-card__title" data-i18n="projects.items.1.title">Penataan Kabel &amp; Patch Panel</h3>
+              <p class="project-card__desc" data-i18n="projects.items.1.desc">Penarikan dan penataan kabel jaringan LAN
+                serta fiber patch panel yang terstruktur.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--scale" style="--stagger: 2;" data-category="infra">
+            <div class="project-card__media">
+              <img src="assets/images/portfolio-3.jpg" alt="Konfigurasi router MikroTik dan manajemen jaringan komputer"
+                width="600" height="450" loading="lazy">
+              <button type="button" class="project-card__zoom js-lightbox-trigger" aria-label="Perbesar gambar proyek">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </button>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat" data-i18n="projects.items.2.categoryLabel">Infrastruktur Jaringan</span>
+              <h3 class="project-card__title" data-i18n="projects.items.2.title">Konfigurasi Router &amp; MikroTik</h3>
+              <p class="project-card__desc" data-i18n="projects.items.2.desc">Pengaturan router MikroTik, manajemen
+                bandwidth, dan segmentasi IP jaringan lokal.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--scale" style="--stagger: 3;" data-category="server">
+            <div class="project-card__media">
+              <img src="assets/images/portfolio-4.jpg" alt="Infrastruktur rack server dan switch jaringan modern"
+                width="600" height="450" loading="lazy">
+              <button type="button" class="project-card__zoom js-lightbox-trigger" aria-label="Perbesar gambar proyek">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </button>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat" data-i18n="projects.items.3.categoryLabel">Setup Ruang Server</span>
+              <h3 class="project-card__title" data-i18n="projects.items.3.title">Penataan Rack Server &amp; Switch</h3>
+              <p class="project-card__desc" data-i18n="projects.items.3.desc">Instalasi perangkat switch, patch panel,
+                dan distribusi jaringan gedung atau kantor.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--scale" style="--stagger: 4;" data-category="wireless">
+            <div class="project-card__media">
+              <img src="assets/images/portfolio-5.jpg"
+                alt="Teknisi internet melakukan pemasangan perangkat dan pengujian Wi-Fi di lokasi" width="600"
+                height="450" loading="lazy">
+              <button type="button" class="project-card__zoom js-lightbox-trigger" aria-label="Perbesar gambar proyek">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </button>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat" data-i18n="projects.items.4.categoryLabel">Jaringan Nirkabel</span>
+              <h3 class="project-card__title" data-i18n="projects.items.4.title">Instalasi Perangkat &amp; Cakupan Wi-Fi
+              </h3>
+              <p class="project-card__desc" data-i18n="projects.items.4.desc">Pemasangan terminal optik, access point,
+                dan pengujian jangkauan sinyal nirkabel di lokasi.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal--scale" style="--stagger: 5;" data-category="fiber">
+            <div class="project-card__media">
+              <img src="assets/images/portfolio-6.jpg"
+                alt="Pemeliharaan dan pengujian redaman sinyal jaringan fiber optic" width="600" height="450"
+                loading="lazy">
+              <button type="button" class="project-card__zoom js-lightbox-trigger" aria-label="Perbesar gambar proyek">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </button>
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__cat" data-i18n="projects.items.5.categoryLabel">Instalasi Fiber Optic</span>
+              <h3 class="project-card__title" data-i18n="projects.items.5.title">Pengujian Redaman &amp; Pemeliharaan
+              </h3>
+              <p class="project-card__desc" data-i18n="projects.items.5.desc">Pemeriksaan berkala perangkat jaringan
+                serta pengukuran redaman sinyal fiber optic.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Process Section -->
+    <section class="section section--surface" id="process">
+      <div class="container">
+        <div class="section-header section-header--center reveal reveal--up">
+          <span class="section-label" data-i18n="process.label">PROSES KERJA</span>
+          <h2 class="section-title" data-i18n="process.title">Tahapan Pengerjaan yang Terstruktur.</h2>
+          <p class="section-desc" data-i18n="process.desc">
+            Dari konsultasi awal hingga pemeliharaan jangka panjang, setiap langkah dirancang agar transparan dan
+            terukur.
+          </p>
+        </div>
+
+        <ol class="process-grid" id="process-grid">
+          <li class="process-step reveal reveal--up is-active-step" style="--stagger: 0;" tabindex="0">
+            <div class="process-step__top">
+              <span class="process-step__num">01</span>
+              <span class="process-step__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-step__title" data-i18n="process.steps.0.title">Konsultasi</h3>
+            <p class="process-step__desc" data-i18n="process.steps.0.desc">
+              Memahami kebutuhan konektivitas, jumlah pengguna, dan tujuan penggunaan pelanggan.
+            </p>
+          </li>
+
+          <li class="process-step reveal reveal--up" style="--stagger: 1;" tabindex="0">
+            <div class="process-step__top">
+              <span class="process-step__num">02</span>
+              <span class="process-step__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-step__title" data-i18n="process.steps.1.title">Survei Lokasi</h3>
+            <p class="process-step__desc" data-i18n="process.steps.1.desc">
+              Melakukan pemeriksaan kondisi lokasi, jalur kabel, serta kebutuhan teknis di lapangan.
+            </p>
+          </li>
+
+          <li class="process-step reveal reveal--up" style="--stagger: 2;" tabindex="0">
+            <div class="process-step__top">
+              <span class="process-step__num">03</span>
+              <span class="process-step__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-step__title" data-i18n="process.steps.2.title">Perencanaan</h3>
+            <p class="process-step__desc" data-i18n="process.steps.2.desc">
+              Menyusun perencanaan instalasi, kebutuhan perangkat, dan skema topologi jaringan.
+            </p>
+          </li>
+
+          <li class="process-step reveal reveal--up" style="--stagger: 3;" tabindex="0">
+            <div class="process-step__top">
+              <span class="process-step__num">04</span>
+              <span class="process-step__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-step__title" data-i18n="process.steps.3.title">Instalasi</h3>
+            <p class="process-step__desc" data-i18n="process.steps.3.desc">
+              Melakukan pemasangan kabel, perangkat jaringan, dan konfigurasi sistem sesuai rencana.
+            </p>
+          </li>
+
+          <li class="process-step reveal reveal--up" style="--stagger: 4;" tabindex="0">
+            <div class="process-step__top">
+              <span class="process-step__num">05</span>
+              <span class="process-step__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-step__title" data-i18n="process.steps.4.title">Pengujian</h3>
+            <p class="process-step__desc" data-i18n="process.steps.4.desc">
+              Melakukan pengujian konektivitas, redaman sinyal, serta kestabilan akses di setiap titik.
+            </p>
+          </li>
+
+          <li class="process-step reveal reveal--up" style="--stagger: 5;" tabindex="0">
+            <div class="process-step__top">
+              <span class="process-step__num">06</span>
+              <span class="process-step__rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-step__title" data-i18n="process.steps.5.title">Pemeliharaan</h3>
+            <p class="process-step__desc" data-i18n="process.steps.5.desc">
+              Memberikan dukungan teknis, pemeriksaan berkala, dan pemeliharaan infrastruktur jaringan.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section--canvas" id="pricing">
+      <div class="container">
+        <div class="section-header section-header--center reveal reveal--up">
+          <span class="section-label" data-i18n="pricing.label">HARGA &amp; PAKET</span>
+          <h2 class="section-title" data-i18n="pricing.title">Transparansi Rancangan Tarif &amp; Paket Layanan.</h2>
+          <p class="section-desc" data-i18n="pricing.desc">
+            Rincian estimasi biaya jasa instalasi, perangkat, serta paket solusi jaringan yang dirancang fleksibel
+            sesuai kondisi lapangan.
+          </p>
+        </div>
+
+        <!-- Category A: Service Pricing -->
+        <div class="pricing-block reveal reveal--up">
+          <div class="pricing-block__header">
+            <h3 class="pricing-block__title" data-i18n="pricing.serviceTabTitle">A. Harga Per Layanan — Rincian Jasa
+              &amp; Estimasi</h3>
+            <p class="pricing-block__sub" data-i18n="pricing.serviceTabSub">
+              Pemisahan komponen jasa instalasi, estimasi material/perangkat, dan potensi biaya tambahan agar mudah
+              dibandingkan.
+            </p>
+          </div>
+          <div class="service-pricing__grid" id="service-pricing-list"></div>
+        </div>
+
+        <!-- Category B: Service Packages -->
+        <div class="pricing-block reveal reveal--up">
+          <div class="pricing-block__header">
+            <h3 class="pricing-block__title" data-i18n="pricing.packageTabTitle">B. Paket Layanan — Basic, Professional
+              &amp; Enterprise</h3>
+            <p class="pricing-block__sub" data-i18n="pricing.packageTabSub">
+              Pilih skala paket yang mendekati kebutuhan Anda sebagai dasar survei teknis dan penawaran resmi.
+            </p>
+          </div>
+          <div class="packages__grid" id="packages-list"></div>
+        </div>
+
+        <div class="pricing-disclaimer reveal reveal--fade">
+          <div class="pricing-disclaimer__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="pricing-disclaimer__title" data-i18n="pricing.disclaimerTitle">Catatan Rancangan Harga (Belum
+              Tarif Resmi Mengikat)</h4>
+            <p class="pricing-disclaimer__text" data-i18n="pricing.disclaimerText">
+              Seluruh nominal Rupiah (Rp) di atas merupakan rancangan estimasi awal yang masih memerlukan konfirmasi
+              pemilik bisnis NETLINK SOLUTIONS. Biaya akhir dapat berubah berdasarkan hasil survei lokasi, jarak
+              penarikan kabel, pilihan perangkat keras, serta tingkat kesulitan teknis di lapangan.
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-wa-bar reveal reveal--up">
+          <div>
+            <h4 class="pricing-wa-bar__title" data-i18n="pricing.waBannerTitle">Butuh Penawaran Resmi Sesuai Survei
+              Lokasi?</h4>
+            <p class="pricing-wa-bar__desc" data-i18n="pricing.waBannerDesc">
+              Kirimkan detail kebutuhan atau alamat lokasi Anda via WhatsApp untuk mendapatkan perhitungan biaya yang
+              akurat dan transparan.
+            </p>
+          </div>
+          <button type="button" class="btn btn--terracotta btn--lg js-whatsapp-btn" data-wa-key="pricing_general">
+            <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+            </svg>
+            <span data-i18n="pricing.waBannerBtn">Konsultasi Harga via WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section--surface" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--split reveal reveal--up">
+          <div>
+            <span class="section-label" data-i18n="testimonials.label">ULASAN PELANGGAN</span>
+            <h2 class="section-title" data-i18n="testimonials.title">Kepercayaan &amp; Pengalaman Pelanggan.</h2>
+          </div>
+          <div>
+            <p class="section-desc" data-i18n="testimonials.desc">
+              Ruang ini disiapkan untuk menampilkan pengalaman nyata pelanggan yang telah menggunakan layanan instalasi
+              dan pemeliharaan NETLINK SOLUTIONS.
+            </p>
+            <p class="testimonials__notice" data-i18n="testimonials.placeholderNotice">
+              Menampilkan slot contoh ulasan terstruktur — ulasan asli pelanggan hanya dipublikasikan setelah verifikasi
+              layanan tanpa mengarang testimoni palsu.
+            </p>
+          </div>
+        </div>
+
+        <div class="testimonials-toolbar reveal reveal--fade">
+          <div class="testimonials-toolbar__controls" role="group" aria-label="Testimonial slider navigation">
+            <button type="button" class="carousel-btn" id="testimonials-prev" aria-label="Ulasan sebelumnya">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <div class="testimonials-dots" id="testimonials-dots" role="tablist" aria-label="Review pages"></div>
+            <button type="button" class="carousel-btn" id="testimonials-next" aria-label="Ulasan berikutnya">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+
+          <button type="button" class="btn btn--outline btn--sm js-open-review-modal" id="open-review-modal-btn">
+            <svg class="icon-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+            </svg>
+            <span data-i18n="testimonials.writeBtn">Berikan Ulasan Anda</span>
+          </button>
+        </div>
+
+        <div class="testimonials-viewport reveal reveal--up" id="testimonials-viewport">
+          <div class="testimonials__track" id="testimonials-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Call To Action Banner -->
+    <section class="cta-banner" aria-label="Consultation Call to Action">
+      <div class="container cta-banner__inner reveal reveal--up">
+        <div>
+          <h2 class="cta-banner__title" data-i18n="cta.title">
+            Siap Membangun Koneksi Internet yang Lebih Stabil dan Rapi?
+          </h2>
+          <p class="cta-banner__subtitle" data-i18n="cta.subtitle">
+            Konsultasikan kebutuhan instalasi fiber optic, konfigurasi jaringan, atau pemeliharaan infrastruktur Anda
+            bersama tim NETLINK SOLUTIONS.
+          </p>
+        </div>
+        <div class="cta-banner__actions">
+          <button type="button" class="btn btn--terracotta btn--lg js-whatsapp-btn" data-wa-key="hero">
+            <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+            </svg>
+            <span data-i18n="cta.btnPrimary">Konsultasi via WhatsApp</span>
+          </button>
+          <a href="#pricing" class="btn btn--outline-dark-band btn--lg" data-i18n="cta.btnSecondary">
+            Lihat Rincian Harga
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section--canvas" id="contact">
+      <div class="container">
+        <div class="section-header section-header--center reveal reveal--up">
+          <span class="section-label" data-i18n="contact.label">HUBUNGI KAMI</span>
+          <h2 class="section-title" data-i18n="contact.title">Hubungi Tim NETLINK SOLUTIONS.</h2>
+          <p class="section-desc" data-i18n="contact.desc">
+            Silakan hubungi kami untuk konsultasi kebutuhan jaringan, penjadwalan survei lokasi, atau permintaan
+            penawaran layanan.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal reveal--left">
+            <div class="contact__info-card">
+              <h3 class="contact__info-heading" data-i18n="contact.infoTitle">Informasi Kontak Resmi</h3>
+              <p class="contact__info-sub" data-i18n="contact.infoSub">
+                Terhubung langsung dengan tim kami untuk wilayah Surakarta dan sekitarnya.
+              </p>
+
+              <ul class="contact__list">
+                <li class="contact__item">
+                  <span class="contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact__label" data-i18n="contact.addressLabel">Alamat</span>
+                    <p class="contact__value js-config-address">Jl. Slamet Riyadi No. 125, Laweyan, Surakarta, Jawa
+                      Tengah, Indonesia.</p>
+                  </div>
+                </li>
+
+                <li class="contact__item">
+                  <span class="contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact__label" data-i18n="contact.waLabel">WhatsApp</span>
+                    <div class="contact__value-row">
+                      <p class="contact__value"><span class="js-wa-display">0878-6145-4963</span></p>
+                      <button type="button" class="contact-copy-btn js-copy-btn" data-copy-target="phone"
+                        aria-label="Salin ke papan klip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                        <span class="contact-copy-btn__label" hidden></span>
+                      </button>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="contact__item">
+                  <span class="contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                      <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact__label" data-i18n="contact.emailLabel">Email</span>
+                    <div class="contact__value-row">
+                      <p class="contact__value">
+                        <a href="mailto:info@netlinksolutions.id"
+                          class="contact__link js-config-email">info@netlinksolutions.id</a>
+                      </p>
+                      <button type="button" class="contact-copy-btn js-copy-btn" data-copy-target="email"
+                        aria-label="Salin ke papan klip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                        <span class="contact-copy-btn__label" hidden></span>
+                      </button>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="contact__item">
+                  <span class="contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10" />
+                      <line x1="2" y1="12" x2="22" y2="12" />
+                      <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact__label" data-i18n="contact.areaLabel">Area Layanan</span>
+                    <p class="contact__value js-config-area">Surakarta dan sekitarnya.</p>
+                  </div>
+                </li>
+
+                <li class="contact__item">
+                  <span class="contact__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10" />
+                      <polyline points="12 6 12 12 16 14" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact__label" data-i18n="contact.hoursLabel">Jam Operasional</span>
+                    <p class="contact__value js-config-hours">Senin–Sabtu, 08.00–17.00 WIB.</p>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="contact__social-slot" id="contact-social-links" hidden></div>
+
+              <button type="button" class="btn btn--terracotta btn--full contact__wa-btn js-whatsapp-btn"
+                data-wa-key="hero">
+                <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+                </svg>
+                <span data-i18n="contact.waDirectBtn">Chat Langsung via WhatsApp</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact__form-wrap reveal reveal--right">
+            <form class="contact-form" id="contact-form" novalidate>
+              <h3 class="contact-form__heading" data-i18n="contact.formTitle">Formulir Konsultasi Cepat</h3>
+              <p class="contact-form__sub" data-i18n="contact.formSub">
+                Lengkapi data berikut untuk mengirim ringkasan kebutuhan Anda langsung ke WhatsApp tim kami.
+              </p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">
+                    <span data-i18n="contact.nameLabel">Nama Lengkap</span> <span class="required">*</span>
+                  </label>
+                  <input type="text" id="contact-name" name="name" class="form-control"
+                    placeholder="Contoh: Budi Santoso" data-i18n-placeholder="contact.namePlaceholder"
+                    autocomplete="name" required>
+                  <span class="form-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">
+                    <span data-i18n="contact.emailInputLabel">Alamat Email</span> <span class="required">*</span>
+                  </label>
+                  <input type="email" id="contact-email" name="email" class="form-control"
+                    placeholder="Contoh: nama@perusahaan.com" data-i18n-placeholder="contact.emailPlaceholder"
+                    autocomplete="email" required>
+                  <span class="form-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-phone" class="form-label">
+                    <span data-i18n="contact.phoneLabel">Nomor WhatsApp</span> <span class="required">*</span>
+                  </label>
+                  <input type="tel" id="contact-phone" name="phone" class="form-control"
+                    placeholder="Contoh: 081234567890" data-i18n-placeholder="contact.phonePlaceholder"
+                    autocomplete="tel" required>
+                  <span class="form-error" id="error-phone" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-service" class="form-label">
+                    <span data-i18n="contact.serviceLabel">Jenis Layanan</span> <span class="required">*</span>
+                  </label>
+                  <select id="contact-service" name="service" class="form-control" required>
+                    <option value="" data-i18n="contact.serviceDefault">-- Pilih Layanan atau Paket --</option>
+                    <option value="Fiber Optic Installation" data-i18n="contact.serviceOpt1">Instalasi Fiber Optic
+                    </option>
+                    <option value="Network Configuration (MikroTik / Switch / LAN-WAN)" data-i18n="contact.serviceOpt2">
+                      Konfigurasi Jaringan (MikroTik / Switch / LAN-WAN)</option>
+                    <option value="Internet Provider Support (IndiHome / Biznet / Iconnet)"
+                      data-i18n="contact.serviceOpt3">Dukungan Provider Internet (IndiHome / Biznet / Iconnet)</option>
+                    <option value="Technical Maintenance & Troubleshooting" data-i18n="contact.serviceOpt4">Pemeliharaan
+                      Teknis &amp; Troubleshooting</option>
+                    <option value="Basic Package" data-i18n="contact.serviceOpt5">Paket Basic</option>
+                    <option value="Professional Package" data-i18n="contact.serviceOpt6">Paket Professional</option>
+                    <option value="Enterprise Package" data-i18n="contact.serviceOpt7">Paket Enterprise</option>
+                    <option value="General Network Consultation" data-i18n="contact.serviceOpt8">Konsultasi Jaringan
+                      Umum</option>
+                  </select>
+                  <span class="form-error" id="error-service" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">
+                  <span data-i18n="contact.messageLabel">Pesan / Detail Kebutuhan</span> <span class="required">*</span>
+                </label>
+                <textarea id="contact-message" name="message" rows="4" class="form-control"
+                  placeholder="Jelaskan kebutuhan instalasi, lokasi, jumlah titik/perangkat, atau kendala jaringan Anda..."
+                  data-i18n-placeholder="contact.messagePlaceholder" required></textarea>
+                <span class="form-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-status" id="form-status" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+                </svg>
+                <span data-i18n="contact.submitBtn">Kirim Pesan via WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col footer__col--brand">
+          <a href="#home" class="brand-logo brand-logo--light" aria-label="NETLINK SOLUTIONS">
+            <span class="brand-logo__icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" rx="8" fill="#353832" stroke="#777B5B" stroke-width="1.2" />
+                <path d="M10 24L18 11L26 24" stroke="#D8CBB8" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M10 24H26" stroke="#B76E4D" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="18" cy="11" r="2.75" fill="#B76E4D" />
+                <circle cx="10" cy="24" r="2.4" fill="#F3F0E8" />
+                <circle cx="26" cy="24" r="2.4" fill="#F3F0E8" />
+              </svg>
+            </span>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name">NETLINK</span>
+              <span class="brand-logo__sub">SOLUTIONS</span>
+            </span>
+          </a>
+          <p class="footer__tagline" data-i18n="footer.tagline">"Connecting Your World, Without Limits."</p>
+          <p class="footer__desc" data-i18n="footer.desc">
+            Solusi instalasi fiber optic, konfigurasi perangkat jaringan, dukungan internet provider, dan pemeliharaan
+            infrastruktur untuk rumah maupun bisnis.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading" data-i18n="footer.quickNavTitle">Navigasi Cepat</h3>
+          <ul class="footer__links">
+            <li><a href="#home" data-i18n="nav.home">Beranda</a></li>
+            <li><a href="#about" data-i18n="nav.about">Tentang Kami</a></li>
+            <li><a href="#services" data-i18n="nav.services">Layanan</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Proyek</a></li>
+            <li><a href="#pricing" data-i18n="nav.pricing">Harga</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading" data-i18n="footer.servicesTitle">Layanan Kami</h3>
+          <ul class="footer__links">
+            <li><a href="#services" data-i18n="services.s1Title">Instalasi Fiber Optic</a></li>
+            <li><a href="#services" data-i18n="services.s2Title">Konfigurasi Jaringan</a></li>
+            <li><a href="#services" data-i18n="services.s3Title">Dukungan Provider Internet</a></li>
+            <li><a href="#services" data-i18n="services.s4Title">Pemeliharaan Teknis</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading" data-i18n="footer.contactTitle">Kontak</h3>
+          <ul class="footer__contact-list">
+            <li class="js-config-area">Surakarta dan sekitarnya.</li>
+            <li>WhatsApp: <span class="js-wa-display">0878-6145-4963</span></li>
+            <li><a href="mailto:info@netlinksolutions.id" class="js-config-email">info@netlinksolutions.id</a></li>
+            <li class="js-config-hours">Senin–Sabtu, 08.00–17.00 WIB.</li>
+          </ul>
+          <div class="footer__social-slot" id="footer-social-links" hidden></div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright" data-i18n="footer.copyright">&copy; 2026 NETLINK SOLUTIONS. Seluruh hak cipta
+          dilindungi.</p>
+        <p class="footer__note" data-i18n="footer.bottomNote">Infrastruktur Digital Modern &amp; Solusi Jaringan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Floating WhatsApp Button -->
+  <button type="button" class="wa-float js-whatsapp-btn" data-wa-key="hero" aria-label="Konsultasi via WhatsApp">
+    <span class="wa-float__tooltip" aria-hidden="true" data-i18n="waFloat.tooltip">Konsultasi</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+    </svg>
+  </button>
+
+  <!-- Project Image Lightbox -->
+  <div class="lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" data-lightbox-close aria-label="Tutup pratinjau gambar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="lightbox__media-wrap">
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev"
+          aria-label="Gambar proyek sebelumnya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next"
+          aria-label="Gambar proyek berikutnya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox__caption">
+        <div class="lightbox__caption-meta">
+          <span class="lightbox__cat" id="lightbox-cat"></span>
+          <span class="lightbox__counter" id="lightbox-counter"></span>
+        </div>
+        <h3 class="lightbox__title" id="lightbox-title"></h3>
+        <p class="lightbox__desc" id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Review Submission Modal -->
+  <div class="review-modal" id="review-modal" role="dialog" aria-modal="true" aria-labelledby="review-modal-title"
+    hidden>
+    <div class="review-modal__backdrop" data-review-close></div>
+    <div class="review-modal__dialog">
+      <div class="review-modal__header">
+        <div>
+          <h3 class="review-modal__title" id="review-modal-title" data-i18n="testimonials.modalTitle">Berikan Ulasan
+            Anda
+          </h3>
+          <p class="review-modal__sub" data-i18n="testimonials.modalSub">
+            Bagikan pengalaman Anda menggunakan layanan NETLINK SOLUTIONS. Ulasan yang masuk akan ditinjau dan
+            diverifikasi terlebih dahulu sebelum dipublikasikan.
+          </p>
+        </div>
+        <button type="button" class="review-modal__close" data-review-close aria-label="Tutup formulir ulasan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <form class="review-form" id="review-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="review-name" class="form-label">
+              <span data-i18n="testimonials.nameLabel">Nama Anda</span> <span class="required">*</span>
+            </label>
+            <input type="text" id="review-name" name="name" class="form-control" placeholder="Contoh: Andi Wijaya"
+              data-i18n-placeholder="testimonials.namePlaceholder" required>
+            <span class="form-error" id="review-error-name" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="review-service" class="form-label">
+              <span data-i18n="testimonials.serviceLabel">Layanan yang Digunakan</span> <span class="required">*</span>
+            </label>
+            <select id="review-service" name="service" class="form-control" required>
+              <option value="" data-i18n="testimonials.serviceDefault">-- Pilih Layanan --</option>
+              <option value="Instalasi Fiber Optic" data-i18n="services.s1Title">Instalasi Fiber Optic</option>
+              <option value="Konfigurasi Jaringan" data-i18n="services.s2Title">Konfigurasi Jaringan</option>
+              <option value="Dukungan Provider Internet" data-i18n="services.s3Title">Dukungan Provider Internet
+              </option>
+              <option value="Pemeliharaan Teknis" data-i18n="services.s4Title">Pemeliharaan Teknis</option>
+            </select>
+            <span class="form-error" id="review-error-service" role="alert"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">
+            <span data-i18n="testimonials.ratingLabel">Rating Kepuasan</span> <span class="required">*</span>
+          </span>
+          <div class="star-picker" id="review-star-picker" role="radiogroup" aria-label="Rating Kepuasan">
+            <button type="button" class="star-picker__btn" data-rating-val="1" role="radio" aria-checked="false"
+              aria-label="1 / 5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+                aria-hidden="true">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </button>
+            <button type="button" class="star-picker__btn" data-rating-val="2" role="radio" aria-checked="false"
+              aria-label="2 / 5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+                aria-hidden="true">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </button>
+            <button type="button" class="star-picker__btn" data-rating-val="3" role="radio" aria-checked="false"
+              aria-label="3 / 5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+                aria-hidden="true">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </button>
+            <button type="button" class="star-picker__btn" data-rating-val="4" role="radio" aria-checked="false"
+              aria-label="4 / 5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+                aria-hidden="true">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </button>
+            <button type="button" class="star-picker__btn" data-rating-val="5" role="radio" aria-checked="false"
+              aria-label="5 / 5">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"
+                aria-hidden="true">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </button>
+            <span class="star-picker__hint" id="review-rating-hint" data-i18n="testimonials.ratingHint">Pilih 1 hingga 5
+              bintang</span>
+          </div>
+          <input type="hidden" id="review-rating" name="rating" value="">
+          <span class="form-error" id="review-error-rating" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="review-text" class="form-label">
+            <span data-i18n="testimonials.reviewLabel">Isi Ulasan</span> <span class="required">*</span>
+          </label>
+          <textarea id="review-text" name="review" rows="4" class="form-control"
+            placeholder="Ceritakan pengalaman Anda terkait proses instalasi, komunikasi teknisi, kerapian kabel, atau stabilitas koneksi..."
+            data-i18n-placeholder="testimonials.reviewPlaceholder" required></textarea>
+          <span class="form-error" id="review-error-text" role="alert"></span>
+        </div>
+
+        <p class="review-form__moderation-note" data-i18n="testimonials.moderationNote">
+          Catatan transparansi: Website ini belum terhubung ke database backend otomatis, sehingga ulasan tidak
+          langsung tampil ke publik dan akan diverifikasi terlebih dahulu oleh tim NETLINK SOLUTIONS.
+        </p>
+
+        <div class="form-status" id="review-form-status" aria-live="polite"></div>
+
+        <div class="review-form__actions">
+          <button type="submit" class="btn btn--primary btn--lg btn--full" id="review-submit-btn">
+            <span data-i18n="testimonials.submitBtn">Kirim Ulasan untuk Moderasi</span>
+          </button>
+          <button type="button" class="btn btn--outline btn--full" id="review-send-wa-btn" hidden>
+            <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12.031 2C6.513 2 2.025 6.487 2.025 12.005c0 1.763.461 3.485 1.337 5.002L2 22l5.115-1.341a9.972 9.972 0 0 0 4.916 1.29h.004c5.518 0 10.005-4.487 10.005-10.004C22.04 6.427 17.55 2 12.031 2Zm5.822 14.212c-.246.693-1.434 1.326-1.99 1.408-.508.075-1.153.106-1.862-.119-.43-.137-.983-.32-1.693-.627-2.98-1.287-4.926-4.293-5.075-4.49-.148-.198-1.212-1.613-1.212-3.077 0-1.464.767-2.184 1.039-2.482.273-.297.595-.372.793-.372.198 0 .396.002.57.01.183.009.429-.07.671.512.248.595.842 2.054.916 2.203.074.149.124.323.025.521-.099.198-.149.322-.298.496-.148.174-.312.388-.446.521-.149.149-.304.311-.131.609.174.298.772 1.273 1.658 2.063 1.138 1.015 2.098 1.33 2.396 1.479.297.148.471.124.644-.074.174-.198.743-.867.942-1.164.198-.298.396-.248.669-.149.272.1 1.734.818 2.032.967.297.149.495.223.569.347.075.124.075.719-.171 1.412Z" />
+            </svg>
+            <span data-i18n="testimonials.sendViaWaBtn">Kirim Draf Ulasan ke Tim via WhatsApp</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 88" role="img" aria-label="IndiHome">
+  <title>IndiHome</title>
+  <!-- Telkomsel Corporate Red #EC2028 -->
+  <g transform="translate(14, 10)">
+    <!-- Wordmark: IndiH + House O + me -->
+    <text x="0" y="42" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#EC2028">IndiH</text>
+    <!-- Iconic House-Shaped O -->
+    <g transform="translate(103, 12)">
+      <path d="M16 2L30 13.5V29C30 30.6569 28.6569 32 27 32H5C3.34315 32 2 30.6569 2 29V13.5L16 2Z" fill="none" stroke="#EC2028" stroke-width="5.2" stroke-linejoin="round"/>
+      <circle cx="16" cy="21" r="3.5" fill="#EC2028"/>
+    </g>
+    <text x="139" y="42" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#EC2028">me</text>
+    <!-- Sub-brand: by Telkomsel -->
+    <text x="198" y="64" text-anchor="end" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#4A5568">by <tspan fill="#EC2028" font-weight="700">Telkomsel</tspan></text>
+  </g>
+</svg>
